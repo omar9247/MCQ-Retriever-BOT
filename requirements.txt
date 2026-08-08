@@ -1,0 +1,7 @@
+pymupdf
+pyTelegramBotAPI
+flask
+gunicorn
+pydantic
+google-genai
+openai
